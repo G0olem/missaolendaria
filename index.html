@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101827">
+<title>Portal dos Lendários | Eventos do Servidor</title>
+<style>
+:root{--bg:#080f1d;--panel:#121f33;--panel2:#1b2b43;--line:#30445f;--gold:#f5cb68;--mint:#79e0b8;--red:#ff7884;--blue:#80bfff;--text:#f3f6fb;--muted:#aab8cc}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#263957 0,transparent 40%),radial-gradient(ellipse at 100% 25%,#342b4d 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{max-width:1120px;margin:auto;padding:22px 18px 70px}.hidden{display:none!important}.login{min-height:90vh;display:grid;place-items:center}.login-card{width:min(100%,520px);padding:32px;border:1px solid #53617a;border-radius:25px;background:linear-gradient(145deg,#172943ee,#101a2bee);box-shadow:0 25px 90px #0008;text-align:center}.login-art{font-size:4.8rem;line-height:1.2;filter:drop-shadow(0 8px 22px #e8b84c55)}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.76rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase}.login h1{font-size:clamp(2rem,7vw,3.3rem);line-height:1;margin:12px 0}.login p{color:var(--muted)}input,select{font:inherit}.nick-input{width:100%;padding:14px 15px;border-radius:12px;border:1px solid #536780;background:#0b1525;color:white;margin:12px 0}.btn{border:1px solid #586b87;background:#1b2d46;color:var(--text);padding:10px 15px;border-radius:11px;font-weight:750;cursor:pointer;transition:.18s}.btn:hover{border-color:var(--gold);transform:translateY(-1px)}.btn.primary{background:linear-gradient(120deg,#8b672a,#59451f);border-color:#d7b65e;color:#fff5d9}.btn.danger{border-color:#75444b;background:#351e2a}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;padding:10px;border:1px solid var(--line);border-radius:15px;background:#101b2bd9;position:sticky;top:8px;z-index:5;backdrop-filter:blur(12px)}.nav button.active{background:#5b4825;border-color:var(--gold);color:#fff0c8}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;color:var(--muted);font-size:.9rem}.hero{position:relative;overflow:hidden;border:1px solid #45536b;border-radius:26px;padding:34px 30px;background:linear-gradient(110deg,rgba(22,37,59,.97),rgba(36,34,62,.91));box-shadow:0 22px 70px #0006}.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:.95;letter-spacing:-.055em;margin:16px 0 12px;max-width:740px}.hero p{color:#c5d0df;max-width:690px;margin:0}.hero-art{position:absolute;right:10px;bottom:-20px;width:min(39%,360px);max-height:260px;object-fit:contain;filter:drop-shadow(0 10px 25px #0009);opacity:.9}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid #52627a;background:#ffffff0b;border-radius:999px;padding:7px 12px;color:#e9eef6;font-size:.85rem}.pill strong{color:var(--gold)}section.page{margin-top:23px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:0 2px 13px}h2{font-size:1.35rem;letter-spacing:-.025em;margin:0}.sub{color:var(--muted);font-size:.9rem;margin:3px 0 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#17263b,#111c2d);border-radius:18px;padding:18px}.reward-card{border-color:#665638;background:linear-gradient(145deg,#2b2a25,#171f2c)}.reward{display:flex;gap:13px;align-items:flex-start}.ico{width:43px;height:43px;display:grid;place-items:center;flex:none;border-radius:13px;background:#f6c85f18;border:1px solid #f6c85f55;font-size:1.3rem}.reward h3{margin:0 0 3px;font-size:1rem}.reward p{margin:0;color:var(--muted);font-size:.89rem}.timer-top{margin:0 0 15px;border:1px solid #8b7041;background:linear-gradient(110deg,#30291f,#17263b);border-radius:18px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px}.time{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:850;letter-spacing:-.05em;color:var(--gold);white-space:nowrap}.timer-label{color:var(--muted);font-size:.84rem}.difficulty-title{display:flex;align-items:center;gap:9px;margin:18px 0 10px;font-size:1rem}.difficulty-title:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint)}.difficulty-title.hard:before{background:var(--gold)}.difficulty-title.extreme:before{background:var(--red)}.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.item{display:flex;align-items:center;gap:11px;padding:12px;background:#101b2b;border:1px solid var(--line);border-radius:13px;min-height:65px}.item input{accent-color:var(--mint);width:18px;height:18px;flex:none}.item label{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;cursor:pointer}.item-name{font-weight:700}.item-name small{display:block;color:var(--muted);font-size:.78rem;font-weight:500}.qty{font-size:.82rem;color:var(--gold);font-weight:800;white-space:nowrap}.item:has(input:checked){border-color:#4b9b7d;background:#102a29}.item:has(input:checked) .item-name{text-decoration:line-through;color:#8ea99e}.progress{height:9px;background:#26364b;border-radius:99px;overflow:hidden;margin-top:13px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--mint),#b4f3c9);transition:width .2s}.progress-row{display:flex;justify-content:space-between;color:var(--muted);font-size:.84rem;margin-top:7px}.rules{counter-reset:rule;display:grid;gap:9px}.rule{counter-increment:rule;display:flex;gap:12px;padding:12px;background:#101b2b;border:1px solid var(--line);border-radius:13px}.rule:before{content:counter(rule,decimal-leading-zero);color:var(--gold);font-weight:850}.rule strong{display:block;margin-bottom:2px}.rule span{color:var(--muted);font-size:.9rem}.callout{border:1px solid #8b7041;background:#3b3020aa;border-radius:15px;padding:15px 17px;color:#f4e6c4}.callout strong{color:var(--gold)}.notice{border:1px solid #805c35;background:linear-gradient(100deg,#3b2b1c,#1d2736);padding:17px;border-radius:17px;margin:0 0 18px}.notice b{color:var(--gold)}.mural-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.player{padding:13px;border:1px solid var(--line);border-radius:13px;background:#101b2b}.player strong{display:block;overflow-wrap:anywhere}.player small{color:var(--muted)}.player .progress{margin-top:8px}.event-hero{position:relative;overflow:hidden;min-height:170px;background:linear-gradient(110deg,#1a3046,#2b2540);border:1px solid #45536b;border-radius:22px;padding:24px}.event-hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1;margin:10px 0}.event-hero p{max-width:690px;color:#c5d0df}.event-emoji{position:absolute;right:25px;top:8px;font-size:7rem;opacity:.2}.match{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 15px;border:1px solid var(--line);background:#101b2b;border-radius:12px}.match b{font-size:1rem}.vs{color:var(--gold);font-weight:900}.tag{font-size:.76rem;color:var(--muted);border:1px solid #43536b;border-radius:99px;padding:4px 8px}.small{font-size:.85rem;color:var(--muted)}.admin-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}footer{text-align:center;color:#7f91a9;font-size:.82rem;margin-top:28px}.image-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.image-strip img{width:100%;height:135px;object-fit:contain;background:radial-gradient(circle,#344765,#111c2d 70%);border:1px solid var(--line);border-radius:15px;padding:8px}.pageview{display:none}.pageview.active{display:block}@media(max-width:700px){.wrap{padding:13px 12px 45px}.hero{padding:25px 20px}.hero-art{width:35%;opacity:.35}.grid,.items{grid-template-columns:1fr}.mural-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:flex-start;flex-direction:column}.timer-top{align-items:flex-start;flex-direction:column}.event-emoji{font-size:5rem}.image-strip img{height:100px}.nav{position:static}}
+
+/* Missão secundária: troca de materiais por Rare Candy */
+.side-quest-card{border-color:#8b7041;background:linear-gradient(145deg,#30291f,#172235);}
+.exchange-layout{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:12px;margin-top:14px;}
+.exchange-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:112px;padding:13px 9px;border:1px solid #665638;background:#101b2b;border-radius:14px;text-align:center;}
+.exchange-icon{font-size:2rem;line-height:1.2;}
+.exchange-name{font-weight:800;}
+.exchange-name small{display:block;color:var(--muted);font-size:.76rem;font-weight:500;}
+.exchange-symbol{color:var(--gold);font-size:1.5rem;font-weight:900;}
+.exchange-result{border-color:#9a7842;background:#362d1e;}
+.side-quest-note{margin:13px 0 0;color:var(--muted);font-size:.88rem;text-align:center;}
+@media(max-width:560px){.exchange-layout{grid-template-columns:1fr;gap:8px}.exchange-item{min-height:82px}.exchange-symbol{line-height:1}}
+</style></head><body>
+<div id="login" class="login wrap"><div class="login-card"><div class="login-art">🏆 ⚡ 🏟️</div><div class="eyebrow">PORTAL OFICIAL · PIXELMON</div><h1>A MISSÃO DOS<br>LENDÁRIOS</h1><p>Entre com seu nick e o código individual recebido da organização. Seu progresso ficará salvo para todos acompanharem.</p><form id="loginForm" novalidate><input id="nickInput" class="nick-input" type="text" minlength="3" maxlength="16" placeholder="Seu nick no Minecraft" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Nick do Minecraft"><input id="pinInput" class="nick-input" type="password" minlength="10" maxlength="32" placeholder="Seu código individual" autocomplete="current-password" aria-label="Código individual"><button id="registerButton" class="btn primary" type="submit" style="width:100%">Entrar no portal →</button></form><p class="small">O mural é visível para todos. Somente quem possui o código individual de um jogador pode alterar o progresso daquela conta.</p><div id="loginError" class="small" role="alert" aria-live="polite" style="color:#ff9aa2;min-height:1.4em;margin-top:8px"></div><button class="btn" type="button" onclick="openReadOnlyPortal()" style="width:100%;margin-top:10px">👁️ Ver mural como visitante</button></div></div>
+<main id="app" class="wrap hidden"><div class="topline"><span>⚔️ PORTAL DOS EVENTOS · PIXELMON</span><span><span id="connectionLabel">Conectado como <b id="currentNick" style="color:var(--gold)"></b> · <span class="small">conta protegida</span></span> <button class="btn" type="button" id="topActionButton" onclick="logout()">Sair</button></span></div>
+<nav class="nav"><button class="btn active" data-page="mission">🏆 Missão dos Lendários</button><button class="btn" data-page="mural">📊 Mural de progresso</button><button class="btn" data-page="hide">🕵️ Esconde-Esconde · 16h</button><button class="btn" data-page="duel">⚔️ Torneio de X1 · 17h</button></nav>
+<div id="mission" class="pageview active"><div class="notice"><b>⚠️ HOJE É O ÚLTIMO DIA DE PREPARAÇÃO. AMANHÃ JÁ SERÁ POSSÍVEL CAÇAR AS INSÍGNIAS DOS ADVERSÁRIOS!</b></div><div class="timer-top"><div><div class="eyebrow">⏳ TEMPO DE MISSÃO</div><div class="timer-label" id="missionStatus">A missão acontece das 11:00 às 00:00</div></div><div style="text-align:right"><div class="time" id="countdown">00:00:00</div><div class="timer-label">Contagem regressiva</div></div></div>
+<header class="hero"><div class="eyebrow">✦ DESAFIO ESPECIAL · PIXELMON</div><h1>A MISSÃO DOS<br>LENDÁRIOS</h1><p><strong>Objetivo:</strong> construir um ginásio e craftar todos os itens da lista. A missão é feita por um trio: juntem recursos, protejam seus materiais e concluam a construção.</p><img class="hero-art" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" alt="Mewtwo" onerror="this.style.display='none'"><div class="meta"><span class="pill">☠️ <strong>Dificuldade:</strong> Extrema</span><span class="pill">🕚 <strong>Horário:</strong> 11:00–00:00</span><span class="pill">👥 <strong>Equipe:</strong> Trio</span></div></header>
+<section class="page"><div class="section-head"><div><h2>🏆 Recompensas da missão</h2><p class="sub">Liberadas depois da entrega e aprovação de tudo.</p></div></div><div class="grid">
+<div class="card reward-card"><div class="reward"><div class="ico">🍬</div><div><h3>6 packs de Doce Raro (Rare Candy)</h3><p>Para fortalecer sua equipe.</p></div></div></div><div class="card reward-card"><div class="reward"><div class="ico">⚡</div><div><h3>3 Pokémon à escolha</h3><p>Dentro das regras do servidor.</p></div></div></div><div class="card reward-card"><div class="reward"><div class="ico">🌿</div><div><h3>5 Naturezas (Natures) à escolha</h3><p>Personalize seus Pokémon.</p></div></div></div><div class="card reward-card"><div class="reward"><div class="ico">🎒</div><div><h3>5 itens à escolha</h3><p>Itens permitidos pela administração.</p></div></div></div><div class="card reward-card"><div class="reward"><div class="ico">💎</div><div><h3>3 Pokémon com IVs máximos</h3><p>Todos os valores individuais no máximo.</p></div></div></div><div class="card reward-card"><div class="reward"><div class="ico">📀</div><div><h3>15 Máquinas Técnicas (TMs)</h3><p>15 ataques da sua escolha para colocar no seu Pokémon.</p></div></div></div></div></section>
+<section class="page" id="secondary-mission"><div class="section-head"><div><h2>✨ Missão secundária</h2><p class="sub">Uma troca extra para conseguir Doce Raro.</p></div></div><div class="card side-quest-card"><div class="eyebrow">✦ TROCA ESPECIAL</div><h3 style="margin:7px 0 0;font-size:1.12rem">Converta materiais em 1 Rare Candy</h3><div class="exchange-layout"><div class="exchange-item"><span class="exchange-icon">✨</span><span class="exchange-name">Pedra luminosa<small>Glowstone</small></span><span class="qty">1 unidade</span></div><span class="exchange-symbol">+</span><div class="exchange-item"><span class="exchange-icon">🍎</span><span class="exchange-name">Maçãs douradas<small>Golden Apples</small></span><span class="qty">2 unidades</span></div><span class="exchange-symbol">=</span><div class="exchange-item exchange-result"><span class="exchange-icon">🍬</span><span class="exchange-name">Doce raro<small>Rare Candy</small></span><span class="qty">1 unidade</span></div></div><p class="side-quest-note">Entregue 1 Pedra Luminosa + 2 Maçãs Douradas para receber 1 Doce Raro.</p></div></section>
+<section class="page"><div class="section-head"><div><h2>📦 Materiais obrigatórios</h2><p class="sub">Marque os itens conforme forem preparados. 1 pack = 64 unidades. Limite total de ferro para fabricar os itens: 40 packs (2.560 barras), já distribuídos nas quantidades abaixo.</p></div><button class="btn" onclick="clearChecks()">Limpar minhas marcações</button></div><div class="card"><div id="items">
+<h3 class="difficulty-title">Dificuldade média</h3><div class="items">
+<div class="item"><input type="checkbox" id="i1"><label for="i1"><span class="item-name">Blocos de ametista<small>Amethyst Blocks</small></span><span class="qty">2 packs</span></label></div><div class="item"><input type="checkbox" id="i2"><label for="i2"><span class="item-name">Blocos de quartzo<small>Quartz Blocks</small></span><span class="qty">2 packs</span></label></div><div class="item"><input type="checkbox" id="i3"><label for="i3"><span class="item-name">Folhas de selva<small>Jungle Leaves</small></span><span class="qty">5 packs</span></label></div><div class="item"><input type="checkbox" id="i4"><label for="i4"><span class="item-name">Poké Bolas<small>Poké Balls</small></span><span class="qty">10 unidades</span></label></div></div>
+<h3 class="difficulty-title hard">Dificuldade alta</h3><div class="items">
+<div class="item"><input type="checkbox" id="i5"><label for="i5"><span class="item-name">Funis<small>Hoppers</small></span><span class="qty">32 unidades</span></label></div><div class="item"><input type="checkbox" id="i6"><label for="i6"><span class="item-name">Observadores<small>Observers</small></span><span class="qty">1 pack</span></label></div><div class="item"><input type="checkbox" id="i7"><label for="i7"><span class="item-name">Mesas de encantamento<small>Enchanting Tables</small></span><span class="qty">32 unidades</span></label></div><div class="item"><input type="checkbox" id="i8"><label for="i8"><span class="item-name">Diamantes<small>Diamonds</small></span><span class="qty">200 unidades</span></label></div><div class="item"><input type="checkbox" id="i9"><label for="i9"><span class="item-name">Maçãs douradas<small>Golden Apples</small></span><span class="qty">1 pack</span></label></div></div>
+<h3 class="difficulty-title extreme">Dificuldade extrema</h3><div class="items">
+<div class="item"><input type="checkbox" id="i10"><label for="i10"><span class="item-name">Pistões<small>Pistons</small></span><span class="qty">256 unidades</span></label></div><div class="item"><input type="checkbox" id="i11"><label for="i11"><span class="item-name">Bigornas<small>Anvils</small></span><span class="qty">64 unidades</span></label></div><div class="item"><input type="checkbox" id="i12"><label for="i12"><span class="item-name">Bússolas da Natureza<small>Nature's Compass</small></span><span class="qty">32 unidades</span></label></div><div class="item"><input type="checkbox" id="i13"><label for="i13"><span class="item-name">Ensopado suspeito<small>Suspicious Stew</small></span><span class="qty">1 pack</span></label></div></div>
+</div><div class="progress"><div class="bar" id="bar"></div></div><div class="progress-row"><span>Seu progresso nos materiais</span><strong id="count">0 de 13 concluídos</strong></div><p id="saveStatus" class="small" role="status" aria-live="polite">As marcações serão compartilhadas com o servidor.</p></div></section>
+<section class="page"><div class="section-head"><div><h2>📜 Regras da missão</h2><p class="sub">Leiam antes de começar para evitar confusão.</p></div></div><div class="card"><div class="rules"><div class="rule"><div><strong>Missão em trio</strong><span>A missão deve ser realizada por uma equipe de exatamente três jogadores.</span></div></div><div class="rule"><div><strong>Confronto entre equipes permitido</strong><span>Você pode atrapalhar seus adversários, inclusive enfrentando-os e roubando recursos, respeitando as regras gerais do servidor.</span></div></div><div class="rule"><div><strong>Ginásios são área protegida</strong><span>É proibido explodir, danificar, invadir para destruir ou fazer qualquer coisa contra o ginásio de outra equipe.</span></div></div><div class="rule"><div><strong>Construção obrigatória</strong><span>Sim: o ginásio precisa ser construído e apresentado. Não basta entregar os materiais.</span></div></div><div class="rule"><div><strong>Itens fabricados pela equipe</strong><span>Os itens com receita devem ser craftados pela própria equipe; não vale comprar ou receber prontos. Para receitas de mods, o JEI do servidor é a referência.</span></div></div><div class="rule"><div><strong>Decoração, iluminação e circulação funcional</strong><span>O ginásio precisa ter decoração temática, boa iluminação e circulação funcional. A administração fará a inspeção antes de aprovar a construção.</span></div></div></div></div></section>
+<section class="page"><div class="section-head"><div><h2>🏟️ O que o ginásio precisa ter</h2><p class="sub">Estrutura mínima para aprovação.</p></div></div><div class="grid"><div class="card"><h3>Estrutura</h3><div class="rules"><div class="rule"><div><strong>Arena de batalha</strong><span>Espaço central amplo, plano e livre para batalhas Pokémon.</span></div></div><div class="rule"><div><strong>Arquibancadas</strong><span>Área para espectadores.</span></div></div><div class="rule"><div><strong>Recepção e entrada</strong><span>Fachada identificável e local de espera.</span></div></div><div class="rule"><div><strong>Sala do líder</strong><span>Espaço próprio para o líder e seus preparativos.</span></div></div><div class="rule"><div><strong>Ginásio original, acabado e permanente</strong><span>A construção deve ter identidade própria, estar finalizada e permanecer no servidor.</span></div></div></div></div><div class="card"><h3>Guia rápido de crafting</h3><div class="rules"><div class="rule"><div><strong>Funil (Hopper)</strong><span>5 barras de ferro + 1 baú.</span></div></div><div class="rule"><div><strong>Observador (Observer)</strong><span>6 pedregulhos + 2 redstones + 1 quartzo do Nether.</span></div></div><div class="rule"><div><strong>Pistão (Piston)</strong><span>3 tábuas + 4 pedregulhos + 1 barra de ferro + 1 redstone.</span></div></div><div class="rule"><div><strong>Maçã dourada (Golden Apple)</strong><span>1 maçã + 8 barras de ouro.</span></div></div><div class="rule"><div><strong>Bigorna (Anvil)</strong><span>3 blocos de ferro + 4 barras de ferro.</span></div></div><div class="rule"><div><strong>Mesa de encantamento (Enchanting Table)</strong><span>1 livro + 2 diamantes + 4 obsidianas.</span></div></div><div class="rule"><div><strong>Bloco de quartzo (Block of Quartz)</strong><span>4 quartzos do Nether.</span></div></div><div class="rule"><div><strong>Bloco de diamante (Block of Diamond)</strong><span>9 diamantes.</span></div></div><div class="rule"><div><strong>Poké Bolas (Poké Balls)</strong><span>Apricorns, discos, bigorna, martelo e base de ferro; conferir receita no JEI.</span></div></div><div class="rule"><div><strong>Bússola da Natureza (Nature's Compass)</strong><span>Receita do mod: conferir a combinação exata no JEI.</span></div></div><div class="rule"><div><strong>Coleta</strong><span>Blocos de ametista são obtidos em geodos; folhas de selva com tesouras ou Toque Suave; ensopado suspeito usa tigela, cogumelos e flor.</span></div></div></div></div></div></section>
+<div class="callout"><strong>Condição de conclusão:</strong> todos os materiais marcados, ginásio construído e inspeção aprovada. O site guarda as marcações neste navegador enquanto não estiver conectado a um banco de dados online.</div></div>
+<div id="mural" class="pageview"><div class="event-hero"><div class="event-emoji">📊</div><div class="eyebrow">RANKING COMPARTILHADO · ATUALIZAÇÃO AO VIVO</div><h1>MURAL DE PROGRESSO</h1><p>Acompanhe a evolução dos 16 jogadores. Quando alguém marcar um material, o mural será atualizado para todos.</p></div><section class="page"><div class="section-head"><div><h2>👥 Jogadores cadastrados</h2><p class="sub" id="muralCount">16 jogadores</p></div><div class="actions"><button class="btn" onclick="exportProgress()">Exportar mural</button><button class="btn" onclick="refreshSharedData()">↻ Atualizar agora</button></div></div><div class="mural-grid" id="muralGrid"></div><div class="callout" style="margin-top:14px"><strong>Mural compartilhado:</strong> os dados ficam salvos no banco online. Todos podem consultar o progresso; cada jogador só consegue alterar sua própria conta usando o código individual.</div></section></div>
+<div id="hide" class="pageview"><div class="event-hero"><div class="event-emoji">🕵️</div><div class="eyebrow">EVENTO DE HOJE · 20/12</div><h1>ESCONDE-ESCONDE</h1><p>Prepare-se para sobreviver à caçada. Encontre um esconderijo e não seja encontrado até o fim do tempo!</p></div><section class="page"><div class="grid"><div class="card"><div class="eyebrow">🕓 HORÁRIO</div><h2 style="font-size:2.4rem;color:var(--gold)">16:00</h2><p class="small">Hoje, 20 de dezembro.</p></div><div class="card"><div class="eyebrow">🗺️ ÁREA</div><h2 style="font-size:2.4rem;color:var(--gold)">300 × 300</h2><p class="small">Área delimitada para a partida.</p></div></div></section><section class="page"><div class="card"><h2>📋 Como vai funcionar</h2><div class="rules" style="margin-top:13px"><div class="rule"><div><strong>5 minutos para se esconder</strong><span>Todos os participantes terão cinco minutos para encontrar um esconderijo.</span></div></div><div class="rule"><div><strong>2 caçadores extremamente fortes</strong><span>Dois caçadores muito poderosos vão procurar os participantes.</span></div></div><div class="rule"><div><strong>30 minutos de caçada</strong><span>Depois do tempo de preparação, começa a perseguição. O objetivo é não ser encontrado até o fim.</span></div></div><div class="rule"><div><strong>Recompensa: 3 desejos</strong><span>Quem não for pego terá direito a quaisquer três desejos, sujeitos à validação da administração.</span></div></div></div></div></section><div class="image-strip"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar" loading="lazy"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png" alt="Absol" loading="lazy"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png" alt="Dragonite" loading="lazy"></div></div>
+<div id="duel" class="pageview"><div class="event-hero"><div class="event-emoji">⚔️</div><div class="eyebrow">EVENTO DE HOJE · 20/12</div><h1>TORNEIO DE X1</h1><p>Sete confrontos. Um vencedor em cada duelo. Hora de provar quem domina a arena!</p></div><section class="page"><div class="grid"><div class="card"><div class="eyebrow">🕔 HORÁRIO</div><h2 style="font-size:2.4rem;color:var(--gold)">17:00</h2><p class="small">Hoje, 20 de dezembro.</p></div><div class="card"><div class="eyebrow">🏅 FORMATO</div><h2 style="font-size:2.1rem;color:var(--gold)">7 confrontos</h2><p class="small">Duelo individual (1 contra 1).</p></div></div></section><section class="page"><div class="section-head"><div><h2>🔥 As lutas</h2><p class="sub">Confrontos definidos pela organização.</p></div></div><div class="grid" id="matches"></div></section><section class="page"><div class="card reward-card"><div class="eyebrow">🏆 RECOMPENSA DE CADA VENCEDOR</div><h2 style="margin:8px 0 12px">Prêmio por vitória</h2><div class="rules"><div class="rule"><div><strong>2 packs de Doce Raro (Rare Candy)</strong><span>128 unidades.</span></div></div><div class="rule"><div><strong>1 Pokémon com IVs máximos</strong><span>Todos os IVs no máximo.</span></div></div><div class="rule"><div><strong>1 Máquina Técnica (TM)</strong><span>À escolha, conforme as regras do servidor.</span></div></div><div class="rule"><div><strong>Reconhecimento do time inimigo</strong><span>O adversário e sua equipe deverão reconhecer a vitória.</span></div></div></div></div></section><div class="image-strip"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png" alt="Machamp" loading="lazy"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png" alt="Lucario" loading="lazy"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png" alt="Mewtwo" loading="lazy"></div></div>
+<footer>PORTAL DOS EVENTOS · A MISSÃO DOS LENDÁRIOS · Boa sorte, treinadores.</footer></main>
+<script>
+'use strict';
+const players=['Benicioloy','bezin21PVP','_dfold','cadww','cereaww','esposito08','gokugame','HeiGolem_c','jeijao123','laerterafafel','PAPPONEJR','Pedrriin21','PROCHA14','Tiago123123','Tonell1','topetom'];
+const matches=[['tiagox','daniel'],['pedrin','bezin'],['papone','rocha'],['esposito','goku'],['pipezao','benicio'],['paixao','enzo'],['golem','toneli']];
+const SUPABASE_URL='https://yvimtihnwskbkiaqormm.supabase.co';
+const SUPABASE_KEY='sb_publishable_aNigRPrx1wKlbnu8ON0JEw_Z30cqeRY';
+const SAVED_NICK_KEY='lendarios_last_nick_v3';
+let activeNick='';
+let activePin='';
+let viewOnlyMode=false;
+let sharedProgress={};
+let supabaseClient=null;
+let realtimeChannel=null;
+let saveTimer=null;
+let saveQueue=Promise.resolve();
+let refreshInFlight=false;
+let refreshPending=false;
+const supabaseReady=import('https://esm.sh/@supabase/supabase-js@2')
+  .then(({createClient})=>{
+    supabaseClient=createClient(SUPABASE_URL,SUPABASE_KEY,{
+      auth:{persistSession:false,autoRefreshToken:false},
+      realtime:{params:{eventsPerSecond:10}}
+    });
+    return supabaseClient;
+  });
+function setLoginMessage(message){const node=document.getElementById('loginError');if(node)node.textContent=message;}
+function setSaveMessage(message){const node=document.getElementById('saveStatus');if(node)node.textContent=message;}
+function escapeHtml(value){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
+function canonicalNick(value){const input=String(value||'').trim();return players.find(name=>name.toLowerCase()===input.toLowerCase())||null;}
+async function callProgressFunction(payload){
+  const response=await fetch(SUPABASE_URL+'/functions/v1/mission-progress',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','apikey':SUPABASE_KEY},
+    body:JSON.stringify(payload)
+  });
+  let body={};
+  try{body=await response.json();}catch(_error){}
+  if(!response.ok)throw new Error(body.error||`Falha na comunicação (${response.status}).`);
+  return body;
+}
+async function loginWithPin(event){
+  if(event)event.preventDefault();
+  const button=document.getElementById('registerButton');
+  const nick=canonicalNick(document.getElementById('nickInput').value);
+  const pin=document.getElementById('pinInput').value.trim();
+  setLoginMessage('');
+  if(!nick){setLoginMessage('Esse nick não está na lista de participantes. Confira a escrita.');return;}
+  if(pin.length<10){setLoginMessage('Digite o código individual recebido da organização.');return;}
+  button.disabled=true;button.textContent='Verificando acesso...';
+  try{
+    await supabaseReady;
+    await callProgressFunction({action:'verify',nick,pin});
+    activeNick=nick;activePin=pin;
+    try{localStorage.setItem(SAVED_NICK_KEY,nick);}catch(_error){}
+    showPortal(nick);
+    await refreshSharedData();
+    subscribeToSharedChanges();
+  }catch(error){
+    console.error('Falha ao entrar:',error);
+    setLoginMessage(error.message||'Não foi possível entrar. Verifique sua conexão e tente novamente.');
+  }finally{
+    button.disabled=false;button.textContent='Entrar no portal →';
+  }
+}
+function showPortal(nick,readOnly=false){
+  viewOnlyMode=readOnly;
+  document.getElementById('login').classList.add('hidden');
+  document.getElementById('app').classList.remove('hidden');
+  const label=document.getElementById('connectionLabel');
+  const topButton=document.getElementById('topActionButton');
+  if(readOnly){label.innerHTML='<b style="color:var(--gold)">Modo visitante</b> · <span class="small">somente leitura</span>';topButton.textContent='Entrar para editar';topButton.onclick=logout;}
+  else{label.innerHTML='Conectado como <b id="currentNick" style="color:var(--gold)"></b> · <span class="small">conta protegida</span>';document.getElementById('currentNick').textContent=nick;topButton.textContent='Sair';topButton.onclick=logout;}
+  document.querySelectorAll('#items input').forEach(input=>{input.disabled=readOnly;});
+  applyCurrentPlayersChecks();
+  renderMural();
+  if(readOnly){document.querySelectorAll('.nav button').forEach(item=>item.classList.toggle('active',item.dataset.page==='mural'));document.querySelectorAll('.pageview').forEach(item=>item.classList.toggle('active',item.id==='mural'));setSaveMessage('Você está visualizando o mural. Entre com seu código para marcar materiais.');}
+  else setSaveMessage('Conectado ao mural compartilhado.');
+}
+async function openReadOnlyPortal(){
+  activeNick='';activePin='';
+  showPortal('',true);
+  try{await supabaseReady;await refreshSharedData();subscribeToSharedChanges();}
+  catch(error){setSaveMessage('Não foi possível conectar ao mural. Recarregue a página e tente novamente.');}
+}
+function logout(){
+  if(saveTimer){clearTimeout(saveTimer);saveTimer=null;if(activeNick&&activePin)persistProgress(getChecks(),activeNick,activePin);}
+  activeNick='';activePin='';viewOnlyMode=false;
+  if(realtimeChannel&&supabaseClient){supabaseClient.removeChannel(realtimeChannel);realtimeChannel=null;}
+  document.getElementById('app').classList.add('hidden');
+  document.getElementById('login').classList.remove('hidden');
+  document.getElementById('pinInput').value='';
+  setLoginMessage('');
+  document.getElementById('registerButton').textContent='Entrar no portal →';
+}
+function getChecks(){return [...document.querySelectorAll('#items input')].map(input=>input.checked);}
+function applyCurrentPlayersChecks(){
+  const values=activeNick&&Array.isArray(sharedProgress[activeNick])?sharedProgress[activeNick]:Array(13).fill(false);
+  document.querySelectorAll('#items input').forEach((input,index)=>{input.checked=!!values[index];});
+  updatePersonalProgressDisplay();
+}
+function updatePersonalProgressDisplay(){
+  const boxes=[...document.querySelectorAll('#items input')];
+  const completed=boxes.filter(input=>input.checked).length;
+  const count=document.getElementById('count');
+  const bar=document.getElementById('bar');
+  if(count)count.textContent=`${completed} de ${boxes.length} concluídos`;
+  if(bar)bar.style.width=(boxes.length?completed/boxes.length*100:0)+'%';
+}
+function loadChecks(){applyCurrentPlayersChecks();}
+function updateProgress(){
+  updatePersonalProgressDisplay();
+  if(!activeNick||!activePin){if(viewOnlyMode)setSaveMessage('Modo visitante: entre com seu código para alterar o progresso.');return;}
+  const snapshot=getChecks();
+  sharedProgress[activeNick]=snapshot;
+  renderMural();
+  setSaveMessage('Salvando seu progresso no mural compartilhado...');
+  if(saveTimer)clearTimeout(saveTimer);
+  const nick=activeNick;
+  const pin=activePin;
+  saveTimer=setTimeout(()=>{saveTimer=null;persistProgress(snapshot,nick,pin);},350);
+}
+function persistProgress(snapshot,nick,pin){
+  if(!nick||!pin)return;
+  saveQueue=saveQueue.catch(()=>{}).then(async()=>{
+    try{
+      await callProgressFunction({action:'save',nick,pin,progress:snapshot});
+      if(activeNick===nick&&JSON.stringify(getChecks())===JSON.stringify(snapshot))setSaveMessage('✓ Progresso salvo e compartilhado com todos.');
+    }catch(error){
+      console.error('Falha ao salvar progresso:',error);
+      if(activeNick===nick)setSaveMessage('Não foi possível salvar: '+(error.message||'verifique sua conexão.'));
+    }
+  });
+  return saveQueue;
+}
+function clearChecks(){
+  if(!activeNick||!activePin){setSaveMessage('Entre com seu código individual para alterar suas marcações.');applyCurrentPlayersChecks();return;}
+  document.querySelectorAll('#items input').forEach(input=>{input.checked=false;});
+  updateProgress();
+}
+function renderMural(){
+  const grid=document.getElementById('muralGrid');
+  if(!grid)return;
+  grid.innerHTML='';
+  const count=document.getElementById('muralCount');
+  if(count)count.textContent=players.length+' jogadores · sincronizado online';
+  players.forEach(nick=>{
+    const checks=Array.isArray(sharedProgress[nick])?sharedProgress[nick]:Array(13).fill(false);
+    const completed=checks.filter(Boolean).length;
+    const percent=Math.round(completed/13*100);
+    const card=document.createElement('div');
+    card.className='player';
+    card.innerHTML=`<strong>${escapeHtml(nick)}</strong><small>${completed}/13 itens · ${percent}%</small><div class="progress"><div class="bar" style="width:${percent}%"></div></div>`;
+    grid.appendChild(card);
+  });
+}
+async function refreshSharedData(){
+  if(refreshInFlight){refreshPending=true;return;}
+  refreshInFlight=true;
+  try{
+    await supabaseReady;
+    const {data,error}=await supabaseClient.from('public_player_progress').select('nick,progress,updated_at');
+    if(error)throw error;
+    const next={};
+    for(const row of (data||[])){
+      if(players.includes(row.nick)&&Array.isArray(row.progress))next[row.nick]=row.progress.map(Boolean).slice(0,13);
+    }
+    sharedProgress=next;
+    renderMural();
+    if(activeNick)applyCurrentPlayersChecks();
+    return true;
+  }catch(error){
+    console.error('Falha ao atualizar mural:',error);
+    setSaveMessage('Não foi possível carregar o mural compartilhado. Atualize a página ou tente novamente.');
+    return false;
+  }finally{
+    refreshInFlight=false;
+    if(refreshPending){refreshPending=false;queueMicrotask(()=>refreshSharedData());}
+  }
+}
+function subscribeToSharedChanges(){
+  if(!supabaseClient||realtimeChannel)return;
+  realtimeChannel=supabaseClient.channel('mission-progress-public-board')
+    .on('postgres_changes',{event:'*',schema:'public',table:'player_progress'},()=>{refreshSharedData();})
+    .subscribe(status=>{
+      if(status==='CHANNEL_ERROR'||status==='TIMED_OUT')console.warn('Canal em tempo real:',status);
+    });
+}
+function exportProgress(){
+  const blob=new Blob([JSON.stringify(sharedProgress,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const anchor=document.createElement('a');
+  anchor.href=url;anchor.download='mural-compartilhado-missao-lendarios.json';anchor.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function initNavigation(){
+  document.querySelectorAll('.nav button').forEach(button=>button.addEventListener('click',()=>{
+    document.querySelectorAll('.nav button').forEach(item=>item.classList.remove('active'));
+    button.classList.add('active');
+    document.querySelectorAll('.pageview').forEach(item=>item.classList.remove('active'));
+    const page=document.getElementById(button.dataset.page);
+    if(page)page.classList.add('active');
+    if(button.dataset.page==='mural')refreshSharedData();
+  }));
+}
+function tickTimer(){
+  const now=new Date();
+  const start=new Date(now);start.setHours(11,0,0,0);
+  const end=new Date(now);end.setHours(24,0,0,0);
+  let target,label;
+  if(now<start){target=start;label='Tempo até o início (11:00)';}
+  else if(now<end){target=end;label='Tempo restante até 00:00';}
+  else{target=new Date(now);target.setDate(target.getDate()+1);target.setHours(11,0,0,0);label='Missão encerrada · próxima abertura em';}
+  const milliseconds=Math.max(0,target-now);
+  const hours=Math.floor(milliseconds/3600000);
+  const minutes=Math.floor(milliseconds%3600000/60000);
+  const seconds=Math.floor(milliseconds%60000/1000);
+  document.getElementById('countdown').textContent=[hours,minutes,seconds].map(value=>String(value).padStart(2,'0')).join(':');
+  document.getElementById('missionStatus').textContent=label;
+}
+function initMatches(){
+  const container=document.getElementById('matches');
+  matches.forEach((pair,index)=>{
+    const element=document.createElement('div');element.className='match';
+    element.innerHTML=`<span class="tag">LUTA ${index+1}</span><b>${escapeHtml(pair[0])}</b><span class="vs">VS</span><b>${escapeHtml(pair[1])}</b>`;
+    container.appendChild(element);
+  });
+}
+function initPortal(){
+  const form=document.getElementById('loginForm');
+  const nickInput=document.getElementById('nickInput');
+  const lastNick=(()=>{try{return localStorage.getItem(SAVED_NICK_KEY)||'';}catch(_error){return '';}})();
+  if(lastNick)nickInput.value=lastNick;
+  form.addEventListener('submit',loginWithPin);
+  document.querySelectorAll('#items input').forEach(input=>input.addEventListener('change',updateProgress));
+  initNavigation();initMatches();tickTimer();window.setInterval(tickTimer,1000);
+  // Mural público também fica acessível visualmente depois do login; o app exige credencial para marcar itens.
+  supabaseReady.then(()=>refreshSharedData()).catch(error=>{
+    console.error('Supabase não carregou:',error);
+    setLoginMessage('Não foi possível conectar ao mural. Confira sua internet e recarregue a página.');
+  });
+}
+window.clearChecks=clearChecks;
+window.exportProgress=exportProgress;
+window.refreshSharedData=refreshSharedData;
+window.logout=logout;
+window.openReadOnlyPortal=openReadOnlyPortal;
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initPortal,{once:true});
+else initPortal();
+</script></body></html>
